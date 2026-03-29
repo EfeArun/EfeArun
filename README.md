@@ -50,11 +50,8 @@ I presented this work at **EMS TAG SciML 2026**, reinforcing my focus on bringin
 
 | Project | What it does | Key result |
 |---------|-------------|------------|
-| **MeshGNN + PANN Surrogate** | Hybrid GNN surrogate for hyperelastic structural analysis with hard-coded polyconvexity and thermodynamic consistency constraints | 25–150× speedup over DOLFINx FEM; deployed on HoloLens 2 for real-time interaction |
-| **GNN Shallow Water Surrogate** | Graph neural network surrogate for 2D shallow water equation simulations | Learned mesh-based dynamics with generalization across unseen geometries |
-| **FNO vs DeepONet — Burgers' Eq.** | Benchmarked Fourier Neural Operator and DeepONet on the 1D Burgers' equation | Comparative study of neural operator architectures on a canonical PDE benchmark |
-| **OkeyTakip** | Mobile score-tracking app for the Turkish tile game Okey, built with Expo, Zustand, and TypeScript | Full-featured cross-platform app with real-time score management |
-| **EMS TAG SciML 2026 Poster** | Conference poster presenting the MeshGNN + PANN surrogate methodology and results | Presented at the European Mechanics Society Technical Activity Group on Scientific ML |
+| **[MeshGNN + PANN Surrogate](https://github.com/EfeArun/mt-hololens-surrogate)** | Hybrid GNN surrogate for hyperelastic structural analysis with hard-coded polyconvexity and thermodynamic consistency constraints | 25–150× speedup over DOLFINx FEM; deployed on HoloLens 2 for real-time interaction |
+| **[GNN Shallow Water Surrogate](https://github.com/EfeArun/gnns)** | Graph neural network surrogate for 2D shallow water equation simulations | Learned mesh-based dynamics with generalization across unseen geometries |
 
 ---
 
@@ -62,7 +59,6 @@ I presented this work at **EMS TAG SciML 2026**, reinforcing my focus on bringin
 
 - Job seeking in **Aerospace & Defense**, **simulation**, and **AI/ML engineering** — based in Germany, open to relocation
 - Improving German: **B2 → C1**
-- Building **OkeyTakip** — mobile score tracker for Okey
 
 ---
 
